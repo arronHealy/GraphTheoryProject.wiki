@@ -1,6 +1,14 @@
 Arron Healy - Graph Theory project Thompson's construction
 
-<br /><br />
+<br />
+
+To run project simply download file and run python grapTheoryProject.py 
+
+<br />
+
+Note: Typo in name of project will fix after project has been marked.
+
+<br />
 
 Python program to read strings, build non-deterministic finite automata and match valid strings.
 
